@@ -18,6 +18,8 @@ def main():
     python_list = [1, 2, 3, 4]
     arr = np.array(python_list)
     print("From a list:", arr)
+
+    # Array creation methods from NumPy
     print("Zeros:", np.zeros(3))
     print("Ones (2x3):\n", np.ones((2, 3)))
     print("arange(0, 10, 2):", np.arange(0, 10, 2))   # start, stop (excluded), step
@@ -64,6 +66,7 @@ def main():
     section("6. Reshaping")
     flat = np.arange(12)
     grid = flat.reshape(3, 4)
+    print("arange 12:\n", flat)
     print("Reshaped to 3x4:\n", grid)
     print("Transposed (4x3):\n", grid.T)
     print("Flattened back:", grid.flatten())
