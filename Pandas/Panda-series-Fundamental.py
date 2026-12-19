@@ -125,7 +125,26 @@ if __name__ == "__main__":
 
 # Practice ideas:
 # 1. Create a Series of 7 daily temperatures indexed by weekday and print the hottest day.
+daily_temperature = pd.Series([28, 23, 25, 22, 26, 25, 27], index=['Sun', 'Mon', 'Tus', 'Web', 'Thr', 'Fir', 'Sat'], name='Daily_Temperature')
+# print('hottest day', daily_temperature.max())
+hottest_day=daily_temperature.sort_values(ascending=False)
+print('hottest day is: ', hottest_day.iloc[0:1])
+
+
 # 2. Select only the weekend values using .loc with a list of labels.
+print('weekend values: sun=', daily_temperature.loc['Sun'], ' Sat=', daily_temperature.loc['Sat'])
 # 3. Put two NaN values in your Series, then fill them with the median.
+print('Mwdian value before nan =',daily_temperature.median())
+daily_temperature['Mon'] = np.nan
+daily_temperature['Wed'] = np.nan
+print('daily temperature with NAN: ', daily_temperature)
+print('Median valud after nan =',daily_temperature.median())
+print('daily temperature filled NAN with Median: ', daily_temperature.fillna(daily_temperature.median())) # fillna return new Series, original unchanged
+# print('daily temperature filled NAN with Median: ', daily_temperature) # print original Series to show it is unchanged
+
 # 4. Use map() to label each temperature "hot" (>= 30) or "pleasant".
+print('Temperature labels:', daily_temperature.map(lambda t: 'hot' if t >= 30 else 'pleasant'))
 # 5. Add two Series with different indexes and explain where NaN appears.
+series_a = pd.Series([23,45,25],index=['Tue', 'Wed', 'Sat'])
+series_b=pd.Series([22,42,29], index=['Sat','Sun','Mon'])
+print('add two series: ', series_a.add(series_b))

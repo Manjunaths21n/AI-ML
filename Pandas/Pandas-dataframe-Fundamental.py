@@ -135,7 +135,28 @@ if __name__ == "__main__":
 
 # Practice ideas:
 # 1. Build a DataFrame of 5 products with columns: name, category, price, quantity.
+products = pd.DataFrame({
+    "name": ["Product A", "Product B", "Product C", "Product D", "Product E"],
+    "category": ["Electronics", "Electronics", "Clothing", "Clothing", "Food"],
+    "price": [120, 80, 50, 60, 30],
+    "quantity": [10, 5, 20, 15, 50]
+})
+print(products);
 # 2. Add a "total" column = price * quantity, then sort by total (highest first).
+products['total'] = products['price'] * products['quantity'];
+print(products);
+
 # 3. Filter products with price > 100 in a category of your choice.
+print('Filter products with price > 100 in a category of your choice:', products[products['price']>100])
+
 # 4. Use groupby("category") to find the total quantity sold per category.
+print('Use groupby("category") to find the total quantity sold per category.')
+print('=>', products.groupby('category')['quantity'].sum())
+
 # 5. Set one price to np.nan, count missing values, and fill it with the mean price.
+print(' Set one price to np.nan, count missing values, and fill it with the mean price.')
+products.loc[0, 'price'] = np.nan
+print(products);
+print('Count of missing prices:', products['price'].isna().sum())
+products['price'] = products['price'].fillna(products['price'].mean())
+print('Products after filling missing price with mean:\n', products)
