@@ -19,7 +19,8 @@ Place new lessons in the folder matching their library/topic.
 
 ## File conventions
 
-- `Fundamental.py` – the main guided lesson for a topic.
+- `Fundamental.py` / `*-Fundamental.py` – the main guided lesson for a topic
+  (e.g. `Pandas/Panda-series-Fundamental.py`, `Pandas/Pandas-dataframe-Fundamental.py`).
 - `Practice.py` / `*-ex1.py` – hands-on exercises and scratch work by the learner.
 - Pandas files use the `Panda-series-*.py` / `Pandas-dataframe.py` naming pattern.
 - Do not rename or overwrite the learner's existing practice files unless asked.

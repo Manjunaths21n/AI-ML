@@ -1,0 +1,5 @@
+Univariate analysis is when you are observing the behaviour of a single variable. You can use histograms, count plots and pie charts to understand the distribution of a single feature.
+Bivariate analysis is when you are observing the relationship between two variables. You can use scatter plots, line plots and bar charts to visualise how one variable affects another.
+Multivariate analysis is when you are observing the relationships and interdependence between more than two variables. In such cases, tools like heat maps and pair plots are useful.
+While dealing with categorical data, you could use count plots, bar charts and box plots to compare different categories or groups.
+While dealing with time series data, visuals such as line plots and area plots can help you visualise changes over time.
