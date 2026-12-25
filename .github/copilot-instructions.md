@@ -13,7 +13,7 @@ Learning material is organized by topic folder:
 - `Python/` – core Python fundamentals
 - `NumPy/` – NumPy arrays and numerical computing
 - `Pandas/` – Pandas Series and DataFrame
-- `Matplotlib-Seaborn/` – data visualization (not started yet)
+- `Matplotlib-Seaborn/` – data visualization (`Matplotlib-Fundamental.py`, `Seaborn-Fundamental.py`; charts are saved to a git-untracked `plots/` folder)
 
 Place new lessons in the folder matching their library/topic.
 
